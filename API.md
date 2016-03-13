@@ -1,4 +1,4 @@
-<table border="1">
+<table>
   <tbody><tr>
   	<th>Name</th>
     <th>API Endpoints</th>
